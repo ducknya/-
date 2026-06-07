@@ -5,10 +5,9 @@ from student import Student
 
 class ExamSys:
     """学生信息与考场管理系统"""
-
     def __init__(self, filename="人工智能编程语言学生名单.txt"):
-        self.students = []  # 所有学生列表
-        self.arranged_students = []  # 考场安排结果，元素为(座位号, Student)
+        self.students = []          # 所有学生列表
+        self.arranged_students = [] # 考场安排结果，元素为(座位号, Student)
         self.filename = filename
         self.load_students()
 
@@ -25,7 +24,7 @@ class ExamSys:
         if not lines:
             print("错误：学生名单文件为空。")
             exit(1)
-
+        
         start_idx = 0
         first_parts = lines[0].strip().split()
         # 如果第一个元素不能转换为整数，则认为是标题行，从第二行开始读取
